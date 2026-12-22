@@ -1,5 +1,7 @@
 # Portfolio
- Aman Saxena - Portfolio
- 
- Work in Progress... Stay Tuned
- Had to remove the old website . To focus on mobile first design and implement it.
+
+Aman Saxena's portfolio: a static page with no build step.
+
+- `index.html` holds the content
+- `style.css` holds the styles
+- `assets/` holds the photo, icons and font
